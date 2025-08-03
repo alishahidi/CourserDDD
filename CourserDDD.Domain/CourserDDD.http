@@ -1,0 +1,6 @@
+@CourserDDD_HostAddress = http://localhost:5108
+
+GET {{CourserDDD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

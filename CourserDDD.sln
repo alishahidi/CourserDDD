@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourserDDD.Domain", "CourserDDD.Domain\CourserDDD.Domain.csproj", "{3FEDBFC6-CF40-438D-BBFD-40827B82F4E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourserDDD.Shared.Abstraction", "CourserDDD.Shared.Abstraction\CourserDDD.Shared.Abstraction.csproj", "{DC1F705F-F996-4C3D-AB32-D4613622A136}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{A5861BB6-9AE5-4E46-A5BD-F78ACA479A00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FEDBFC6-CF40-438D-BBFD-40827B82F4E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FEDBFC6-CF40-438D-BBFD-40827B82F4E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FEDBFC6-CF40-438D-BBFD-40827B82F4E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FEDBFC6-CF40-438D-BBFD-40827B82F4E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC1F705F-F996-4C3D-AB32-D4613622A136}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC1F705F-F996-4C3D-AB32-D4613622A136}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC1F705F-F996-4C3D-AB32-D4613622A136}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC1F705F-F996-4C3D-AB32-D4613622A136}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DC1F705F-F996-4C3D-AB32-D4613622A136} = {A5861BB6-9AE5-4E46-A5BD-F78ACA479A00}
+	EndGlobalSection
+EndGlobal
